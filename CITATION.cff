@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "DEFault: Detection and Diagnosis of Faults in Deep Neural Networks"
+type: software
+authors:
+  - family-names: "Jahan"
+    given-names: "Sigma"
+repository-code: "https://github.com/SigmaJahan/DEFault-DNN-Debugging"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Improved Detection and Diagnosis of Faults in Deep Neural Networks Using Hierarchical and Explainable Classification"
+  authors:
+    - family-names: "Jahan"
+      given-names: "Sigma"
+    - family-names: "Shah"
+      given-names: "Mehil B."
+    - family-names: "Mahbub"
+      given-names: "Parvez"
+    - family-names: "Rahman"
+      given-names: "Mohammad Masudur"
+  collection-title: "2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)"
+  start: 2944
+  end: 2956
+  year: 2025
+  doi: "10.1109/ICSE55347.2025.00224"
