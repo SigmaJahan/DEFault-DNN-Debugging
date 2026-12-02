@@ -33,6 +33,12 @@ The output is the root cause plus readable insights a developer can act on.
 
 All numbers above are the values reported in the paper.
 
+<p align="center">
+  <img src="figures/shap-feature-impact.png" alt="SHAP summary plot of dynamic features such as GPU memory utilization and loss oscillation" width="50%">
+  <br>
+  <em>Feature impact on faulty DNN program detection, measured with SHAP.</em>
+</p>
+
 ## Repository Layout
 
 Each folder is one step of the method in the paper (Section IV, Fig. 1). The folders read top to bottom in the order the method runs.
@@ -60,6 +66,12 @@ The three levels in the diagram above map to [default/](default/) as follows.
 3. **Root Cause Analysis (L3)** in [default/C_RootCauseAnalysis/](default/C_RootCauseAnalysis/). For hyperparameter faults, finer classifiers pin the cause to learning rate, batch size, epochs, or disable batching. For layer faults, an explainer module ranks static features with SHAP to point at the cause.
 
 The base learner is Random Forest, tuned with grid search and 5-fold cross-validation.
+
+<p align="center">
+  <img src="figures/fault-types-and-root-causes.png" alt="Hierarchy of DNN faults split into training faults and model faults, each with its root causes">
+  <br>
+  <em>Types of DNN faults and their root causes.</em>
+</p>
 
 ## The Dataset (Deep4ge)
 
